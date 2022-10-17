@@ -1,3 +1,5 @@
+<< [Home](https://github.com/AndresSplatus/Ultris/wiki)
+
 The Ominous Pearl is an item obtained after defeating the [Corrupted Enderman](https://github.com/AndresSplatus/Ultris/wiki/Corrupted-Enderman). The pearl has an enchanted glint and can not be thrown, upon attempting to it'll fail to throw and return it to the player.
 
 The Ominous Pearl can be used to locate the [Sanctum](https://github.com/AndresSplatus/Ultris/wiki/Sanctum) structure. Combine your Ominous Pearl with blaze powder in a Smithing Table to create the Ominous Eye of Ender. This eye of ender when thrown, reveals the Ominous Presence of the nearest [Sanctum](https://github.com/AndresSplatus/Ultris/wiki/Sanctum) structure. As you get closer, the number decreases until once you're within 100 blocks, the eye of ender moves down underground.
