@@ -2,6 +2,10 @@ This page will explain frequently asked questions or questions you may have abou
 
 
 
+
+
+
+
 ## **Q: Why is there a mod version and a datapack version of Ultris?**
 
 The major difference between the two besides the fact one ends in .jar and the other in .zip is that the mod version loads on all worlds you join, meanwhile the datapack version has to be manually installed everytime you make a new world.
