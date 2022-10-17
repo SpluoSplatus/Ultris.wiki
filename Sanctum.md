@@ -16,8 +16,8 @@ Within each Sanctum, a lab can be discovered to the left of the pathway of the c
 
 ![image](https://user-images.githubusercontent.com/67127955/196304061-20d33c3f-891e-4174-a6a6-f0bedc9ee435.png)
 
-To corrupt an enderman, first you'll need to create Corrupt Dust. The recipe for it is found on item frames on the walls of the room, but it cannot be created in a simple crafting table. You'll have to put the materials found on the item frame into the dispenser swirling with corruption particles in the _exact_ positioning you see it on the item frames. If you removed the items from the frame or forgot the recipe, an image is displayed below of it.
+To corrupt an enderman, first you'll need to create [Corrupt Dust](https://github.com/AndresSplatus/Ultris/wiki/Corrupt-Dust). The recipe for it is found on item frames on the walls of the room, but it cannot be created in a simple crafting table. You'll have to put the materials found on the item frame into the dispenser swirling with corruption particles in the _exact_ positioning you see it on the item frames. If you removed the items from the frame or forgot the recipe, an image is displayed below of it.
 
 ![image](https://user-images.githubusercontent.com/67127955/196304047-f53c111f-26b3-4fc3-ac71-e5a55bcf0d6a.png)
 
-You can only make Corrupt Dust within the Sanctum Lab. If you break the dispenser, it will just drop as a dispenser and work like one anywhere else. You can safely place it back in its original spot to reactivate the corrupter.
+You can only make [Corrupt Dust](https://github.com/AndresSplatus/Ultris/wiki/Corrupt-Dust) within the Sanctum Lab. If you break the dispenser, it will just drop as a dispenser and work like one anywhere else. You can safely place it back in its original spot to reactivate the corrupter.
