@@ -1,4 +1,5 @@
-<< [Home](https://github.com/AndresSplatus/Ultris/wiki)
+<- [Home](https://github.com/AndresSplatus/Ultris/wiki)
+
 
 The Ominous Pearl is an item obtained after defeating the [Corrupted Enderman](https://github.com/AndresSplatus/Ultris/wiki/Corrupted-Enderman). The pearl has an enchanted glint and can not be thrown, upon attempting to it'll fail to throw and return it to the player.
 
