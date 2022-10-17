@@ -24,9 +24,7 @@ There will likely not be a Forge mod release of Ultris. Forge is buggy with Ultr
 
 ## **Q: Can you create a Ultris file for [x] Minecraft version?**
 
-You can download old Ultris versions [here](https://drive.google.com/drive/folders/18qBm0YGJj6djzD6br5PO3VkLzbua3z6-?usp=sharing ).
+You can download old Ultris datapack versions [here](https://drive.google.com/drive/folders/18qBm0YGJj6djzD6br5PO3VkLzbua3z6-?usp=sharing ).
 
-One thing to note about older versions of Ultris is that they are unsupported versions. Any issues encountered in these past versions will not be fixed for that specific version as they are likely fixed in the latest version. These older versions also are only supported as datapacks.
-
-Older versions of Ultris that aren't provided in the version archive above will not be made. The only way you could really get yourself a version of Ultris before 1.17 is by commissioning me on my Discord for one and it might take a lot of time so it may also cost a lot.
+Old version files besides the ones above will not be made. The only way you could really get yourself a version of Ultris before 1.17 is by commissioning me on my Discord for one and it might take a lot of time so it may also cost a lot.
 
