@@ -28,14 +28,14 @@ You can download old Ultris datapack versions [here](https://drive.google.com/dr
 
 Old version files besides the ones above will not be made. The only way you could really get yourself a version of Ultris before 1.17 is by commissioning me on my Discord for one and it might take a lot of time so it may also cost a lot.
 
-## **Q: Can I use Ultris on Realms?
+## **Q: Can I use Ultris on Realms?**
 
 A majority of Ultris will not work on Realms. Since Datapack worldgen is marked as experimental, it is not available for usage on Realms. If you try to load Ultris on realms, all structures of Ultris will not generate.
 
-## **Q: Will you ever add new bosses?
+## **Q: Will you ever add new bosses?**
 
 Ultris will not be getting new bosses as it would feel weird to suddenly change the current 8 bosses that exist. The only boss I’d really consider removing or replacing is [Phantom Swarm](https://github.com/AndresSplatus/Ultris/wiki/FAQ/_edit) because of it’s annoying spawning.
 
-## **Q: I’ve encountered a bug, where do I report it?
+## **Q: I’ve encountered a bug, where do I report it?**
 
 Join my [Discord Server](https://discord.gg/SyEGYGr5BF) and report it to the #report-bugs channel
