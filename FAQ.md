@@ -1,8 +1,7 @@
-This page will explain frequently asked questions or questions you may have about Ultris
-
-
-
 <- [Home](https://github.com/AndresSplatus/Ultris/wiki)
+
+
+This page will explain frequently asked questions or questions you may have about Ultris
 
 
 
