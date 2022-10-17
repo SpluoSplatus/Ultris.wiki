@@ -4,6 +4,10 @@ The Corrupted Enderman is an Enderman empowered by a sinister energy. It’s voi
 
 ![](https://cdn.discordapp.com/attachments/748244223903400028/947979244410118214/2022-02-28_16.21.41.png)
 
+# **Spawning**
+
+The Corrupted Enderman’s spawning works by player, meaning all players have an equal chance of finding one. It’ll attempt a spawn around the player every 5 minutes, and in a 1% chance, a Corrupted Enderman spawns
+
 # **Attributes**
 
 The boss has about 100 hearts (200.0f). It moves directly towards the nearest player, can phase through walls and randomly teleport. Occasionally, it’ll shoot Corruption Orbs, when will deal damage unless blocked with a shield.
