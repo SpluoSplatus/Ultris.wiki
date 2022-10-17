@@ -1,4 +1,4 @@
-* This page will explain frequently asked questions or questions you may have about Ultris
+This page will explain frequently asked questions or questions you may have about Ultris
 
 
 
