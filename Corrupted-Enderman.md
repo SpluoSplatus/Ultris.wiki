@@ -1,4 +1,4 @@
-<- [Home](https://github.com/AndresSplatus/Ultris/wiki)
+<< [Home](https://github.com/AndresSplatus/Ultris/wiki)
 
 # **About**
 
