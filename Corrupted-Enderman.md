@@ -12,10 +12,10 @@ The Corrupted Enderman’s spawning works by player, meaning all players have an
 
 # **Attributes**
 
-The boss has about 100 hearts (200.0f). It moves directly towards the nearest player, can phase through walls and randomly teleport. Occasionally, it’ll shoot Corruption Orbs, when will deal damage unless blocked with a shield.
+The boss has about 100 hearts (200.0f). It moves directly towards the nearest player, can phase through walls and randomly teleport. Occasionally, it’ll shoot Corruption Orbs, which will deal damage unless blocked with a shield.
 
 # **Drops**
 
 The Corrupted Enderman drops the following:
 - A medium amount of XP
-- Ominous Pearl
+- [Ominous Pearl](https://github.com/AndresSplatus/Ultris/Ominous-Pearl)
