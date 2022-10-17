@@ -8,52 +8,14 @@ The Sanctum is a large, randomly generated, underground dungeon in the overworld
 
 The Sanctum generates underground in the Overworld in the same biomes the strongholds generate in. To locate the Sanctum, you'll need to get an [Ominous Pearl](https://github.com/AndresSplatus/Ultris/wiki/Ominous-Pearl) and merge it with blaze powder in a smithing table. The Sanctum has 17 different room pieces that can generate and 28 total structures pieces. The structure is spaced with a max of 100 chunks and separated by a minimum of 50 chunks. The Sanctum generates 7 jigsaw levels meaning it will branch out 7 times from the center of the Sanctum.
 
-Here the names of all the possible room the Sanctum can generate:
+# **Lab**
 
-1_splatus:ultris/sanctum
+Within each Sanctum, a lab can be discovered to the left of the pathway of the center of the Sanctum. Within this lab, souls are experimented with and turned into corruptions that have no minds of their own. If the player truly wishes to, they too can create corruptions, specifically Corrupted Enderman.
 
-1_splatus:ultris/path
+![image](https://user-images.githubusercontent.com/67127955/196304061-20d33c3f-891e-4174-a6a6-f0bedc9ee435.png)
 
-1_splatus:ultris/path_bridge
+To corrupt an enderman, first you'll need to create Corrupt Dust. The recipe for it is found on item frames on the walls of the room, but it cannot be created in a simple crafting table. You'll have to put the materials found on the item frame into the dispenser swirling with corruption particles in the _exact_ positioning you see it on the item frames. If you removed the items from the frame or forgot the recipe, an image is displayed below of it.
 
-1_splatus:ultris/intersect1
+![image](https://user-images.githubusercontent.com/67127955/196304047-f53c111f-26b3-4fc3-ac71-e5a55bcf0d6a.png)
 
-1_splatus:ultris/intersect2
-
-1_splatus:ultris/room1
-
-1_splatus:ultris/room2
-
-1_splatus:ultris/room3
-
-1_splatus:ultris/room4
-
-1_splatus:ultris/room5
-
-1_splatus:ultris/room6
-
-1_splatus:ultris/stairs
-
-1_splatus:ultris/stairs3
-
-1_splatus:ultris/stairs2
-
-1_splatus:ultris/big_room1
-
-1_splatus:ultris/big_room2
-
-1_splatus:ultris/big_room3
-
-1_splatus:ultris/sanctum_tower
-
-1_splatus:ultris/room_enderman_storage
-
-1_splatus:ultris/room_villager_storage
-
-1_splatus:ultris/cracked_walls
-
-1_splatus:ultris/room_allay
-
-1_splatus:ultris/room_sculk
-
-1_splatus:ultris/lab
+You can only make Corrupt Dust within the Sanctum Lab. If you break the dispenser, it will just drop as a dispenser and work like one anywhere else. You can safely place it back in its original spot to reactivate the corrupter.
