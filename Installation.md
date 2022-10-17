@@ -12,6 +12,7 @@ This section covers the installation of the datapack version of Ultris. The data
 3. Hover over the icon for the datapack and click the arrow to move it to the "Selected" list
 4. Click "Done" and generate your world
 
+**For Existing Worlds**
 1. Open your minecraft's saves folder %AppData% > .minecraft > saves > yourworld
 2. Drag the datapack zip into the datapacks folder in the selected world
 3. Do not unzip it. Once its in the folder, leave and rejoin your game, and it should work!
