@@ -7,3 +7,11 @@ On this wiki, you'll be able to find helpful information about the mod regarding
 Fabric Mod Version: [Download](https://www.curseforge.com/minecraft/mc-mods/ultris-boss-expansion)
 
 Datapack Version: [Download](https://www.planetminecraft.com/data-pack/ultris-minecraft-boss-expansion/)
+
+# **Pages**
+
+**Support**
+- [Installation](https://github.com/AndresSplatus/Ultris/wiki/Installation)
+- [FAQ](https://github.com/AndresSplatus/Ultris/wiki/FAQ)
+- [License](https://github.com/AndresSplatus/Ultris/wiki/License)
+- [Get Help](https://github.com/AndresSplatus/Ultris/wiki/Support)
