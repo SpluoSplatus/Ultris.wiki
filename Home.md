@@ -1,4 +1,4 @@
-### Home Page
+# **Home Page**
 
 Welcome to the Ultris wiki!
 
