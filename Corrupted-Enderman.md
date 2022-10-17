@@ -18,4 +18,4 @@ The boss has about 100 hearts (200.0f). It moves directly towards the nearest pl
 
 The Corrupted Enderman drops the following:
 - A medium amount of XP
-- [Ominous Pearl](https://github.com/AndresSplatus/Ultris/Ominous-Pearl)
+- [Ominous Pearl](https://github.com/AndresSplatus/Ultris/wiki/Ominous-Pearl)
