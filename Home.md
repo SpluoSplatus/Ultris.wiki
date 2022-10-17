@@ -1,7 +1,5 @@
-Welcome to the Project-Spluos wiki!
+Welcome to the Ultris wiki!
 
-Project Splous encompasses all of the Minecraft content created by me, Splatus, mainly datapacks and mods. Below you can currently find info about Ultris, but more info is planned to be added for my other content as well.
+Ultris is a Minecraft Boss Expansion mod and datapack that expands Minecraft with 8 new exciting bosses to take on, each with their own quests and rewards. Explore multiple new boss structures, special items, and new foes for you to take on.
 
-Projects:
-
-Ultris
+On this wiki, you'll be able to find helpful information about the mod regarding the bosses in the mod, items, and more to be added soon.
