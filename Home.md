@@ -16,13 +16,18 @@ Datapack Version: [Download](https://www.planetminecraft.com/data-pack/ultris-mi
 - [License](https://github.com/AndresSplatus/Ultris/wiki/License)
 - [Get Help](https://github.com/AndresSplatus/Ultris/wiki/Support)
 
-
 **Bosses**
-- [Corrupted Enderman](https://github.com/AndresSplatus/Ultris/wiki/Corrupted Enderman)
+- [Corrupted Enderman](https://github.com/AndresSplatus/Ultris/wiki/Corrupted-Enderman)
 - [Blaze King](https://github.com/AndresSplatus/Ultris/wiki/Blaze-King)
 - [Ultra Wither](https://github.com/AndresSplatus/Ultris/wiki/Ultra-Wither)
 - [Sanctum Keeper](https://github.com/AndresSplatus/Ultris/wiki/Sanctum-Keeper)
 - [Giant](https://github.com/AndresSplatus/Ultris/wiki/Giant)
 - [Phantom Swarm](https://github.com/AndresSplatus/Ultris/wiki/Phantom-Swarm)
 - [Illusioner](https://github.com/AndresSplatus/Ultris/wiki/Illusioner)
-- [Shulker Stone](https://github.com/AndresSplatus/Ultris/wiki/Shulker Stone)
+- [Shulker Stone](https://github.com/AndresSplatus/Ultris/wiki/Shulker-Stone)
+
+
+**Structures**
+- [Sanctum](https://github.com/AndresSplatus/Ultris/wiki/Sanctum)
+- [Blaze King Tower](https://github.com/AndresSplatus/Ultris/wiki/Blaze-King-Tower)
+- [End Pyramid](https://github.com/AndresSplatus/Ultris/wiki/End-Pyramid)
