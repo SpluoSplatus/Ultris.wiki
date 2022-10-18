@@ -30,4 +30,5 @@ _This wiki is currently a work in progess, more is to be added soon!_
 - [Sanctum](https://github.com/AndresSplatus/Ultris/wiki/Sanctum)
 
 _This wiki was created 10/16/2022_
+
 _Created by SpluoSplatus#4730_
