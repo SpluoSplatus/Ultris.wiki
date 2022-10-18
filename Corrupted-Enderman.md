@@ -10,6 +10,8 @@ The Corrupted Enderman is an Enderman empowered by a sinister energy. It’s voi
 
 The Corrupted Enderman’s spawning works by player, meaning all players have an equal chance of finding one. It’ll attempt a spawn around the player every 5 minutes, and in a 1% chance, a Corrupted Enderman spawns
 
+Alternatively, a Corrupted Enderman can be created by dropping [Corrupt Dust](https://github.com/AndresSplatus/Ultris/wiki/Corrupt-Dust) on an enderman.
+
 # **Attributes**
 
 The boss has about 100 hearts (200.0f). It moves directly towards the nearest player, can phase through walls and randomly teleport. Occasionally, it’ll shoot Corruption Orbs, which will deal damage unless blocked with a shield.
