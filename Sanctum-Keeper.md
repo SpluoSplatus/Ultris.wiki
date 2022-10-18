@@ -25,6 +25,6 @@ It'll enter this phase teleporting randomly across the arena, but splitting itse
 The Sanctum Keeper drops the following:
 
 - A large amount of XP
-- [Spirit Bow](https://github.com/AndresSplatus/Ultris/Spirit-Bow)
+- [Spirit Bow](https://github.com/AndresSplatus/wiki/Ultris/Spirit-Bow)
 - [Soul of the Sanctum Keeper](https://github.com/AndresSplatus/Ultris/Soul-of-the-Sanctum-Keeper)
 - [Sanctum Keeper Armor](https://github.com/AndresSplatus/Ultris/Sanctum-Keeper-Armor)
