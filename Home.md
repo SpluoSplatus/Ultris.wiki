@@ -38,6 +38,8 @@ _This wiki is currently a work in progess, more is to be added soon!_
 
 **Structures**
 - [Sanctum](https://github.com/AndresSplatus/Ultris/wiki/Sanctum)
+- [Blaze King Tower](https://github.com/AndresSplatus/Ultris/wiki/Blaze-King-Tower)
+- [End Pyramid](https://github.com/AndresSplatus/Ultris/wiki/End-Pyramid)
 
 **Mobs**
 - [Soul](https://github.com/AndresSplatus/Ultris/wiki/Soul)
