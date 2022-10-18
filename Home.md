@@ -11,7 +11,7 @@ Datapack Version: [Download](https://www.planetminecraft.com/data-pack/ultris-mi
 # **Pages**
 _This wiki is currently a work in progess, more is to be added soon!_
 
-**Support**
+**General**
 - [Installation](https://github.com/AndresSplatus/Ultris/wiki/Installation)
 - [FAQ](https://github.com/AndresSplatus/Ultris/wiki/FAQ)
 - [License](https://github.com/AndresSplatus/Ultris/wiki/License)
