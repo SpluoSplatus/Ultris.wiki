@@ -24,6 +24,8 @@ _This wiki is currently a work in progess, more is to be added soon!_
 
 **Items**
 - [Ominous Pearl](https://github.com/AndresSplatus/Ultris/wiki/Ominous-Pearl)
+- [Blaze King Helmet](https://github.com/AndresSplatus/Ultris/wiki/Blaze-King-Helmet)
+- [Spirit Bow](https://github.com/AndresSplatus/Ultris/wiki/Spirit-Bow)
 - [Corrupt Dust](https://github.com/AndresSplatus/Ultris/wiki/Corrupt-Dust)
 
 **Structures**
