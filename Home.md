@@ -17,6 +17,7 @@ _This wiki is currently a work in progess, more is to be added soon!_
 - [Installation](https://github.com/AndresSplatus/Ultris/wiki/Installation)
 - [FAQ](https://github.com/AndresSplatus/Ultris/wiki/FAQ)
 - [License](https://github.com/AndresSplatus/Ultris/wiki/License)
+- [Translations](https://github.com/AndresSplatus/Ultris/wiki/Translations)
 - [Get Help](https://github.com/AndresSplatus/Ultris/wiki/Support)
 
 **Bosses**
