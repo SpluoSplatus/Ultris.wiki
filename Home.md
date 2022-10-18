@@ -33,6 +33,11 @@ _This wiki is currently a work in progess, more is to be added soon!_
 **Structures**
 - [Sanctum](https://github.com/AndresSplatus/Ultris/wiki/Sanctum)
 
+**Mobs**
+- [Soul](https://github.com/AndresSplatus/Ultris/wiki/Soul)
+- [Soul of the Sanctum Keeper](https://github.com/AndresSplatus/Ultris/wiki/Soul-of-the-Sanctum-Keeper)
+- [Sanctum Guard](https://github.com/AndresSplatus/Ultris/wiki/Sanctum-Guard)
+
 ***
 
 _This wiki was created 10/16/2022_
