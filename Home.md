@@ -22,7 +22,12 @@ _This wiki is currently a work in progess, more is to be added soon!_
 **Bosses**
 - [Corrupted Enderman](https://github.com/AndresSplatus/Ultris/wiki/Corrupted-Enderman)
 - [Blaze King](https://github.com/AndresSplatus/Ultris/wiki/Blaze-King)
+- [Ultra Wither](https://github.com/AndresSplatus/Ultris/wiki/Ultra-Wither)
 - [Sanctum Keeper](https://github.com/AndresSplatus/Ultris/wiki/Sanctum-Keeper)
+- [Giant](https://github.com/AndresSplatus/Ultris/wiki/Giant)
+- [Phantom Swarm](https://github.com/AndresSplatus/Ultris/wiki/Phantom-Swarm)
+- [Illusioner](https://github.com/AndresSplatus/Ultris/wiki/Illusioner)
+- [Shulker Stone](https://github.com/AndresSplatus/Ultris/wiki/Shulker-Stone)
 
 **Items**
 - [Ominous Pearl](https://github.com/AndresSplatus/Ultris/wiki/Ominous-Pearl)
