@@ -1,6 +1,5 @@
 <- [Home](https://github.com/AndresSplatus/Ultris/wiki)
 
-# **About**
 
 The Sanctum is a large, randomly generated, underground dungeon in the overworld that stores souls and uses their energy for sinister motives. The walls of the structure have been warped with the twisted energy of souls and much of the lighting and maintenance of the structure is powered by the energy of souls. The structure ultimately leads to the a central throne room, which upon entering will summon the [Sanctum Keeper](https://github.com/AndresSplatus/Ultris/wiki/Sanctum-Keeper), Collector of Souls.
 
