@@ -4,6 +4,6 @@ The Spirit Bow is a ranged, bow weapon dropped from the [Sanctum Keeper](https:/
 
 If you sneak whilst aiming the Spirit Bow, you can teleport up to 16 blocks in the aimed direction. A preview of where you will teleport will display in particles that can only be seen by you, but the area that is selected to be teleported to will be visible to other players.
 
-This weapon works with normal bow enchants.
+This bow works with bow enchants.
 
 ![](https://cdn.discordapp.com/attachments/748244223903400028/1031961469501325322/Untitled363_20221018120113.PNG)
