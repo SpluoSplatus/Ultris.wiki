@@ -9,6 +9,7 @@ Fabric Mod Version: [Download](https://www.curseforge.com/minecraft/mc-mods/ultr
 Datapack Version: [Download](https://www.planetminecraft.com/data-pack/ultris-minecraft-boss-expansion/)
 
 # **Pages**
+_This wiki is currently a work in progess, more is to be added soon!_
 
 **Support**
 - [Installation](https://github.com/AndresSplatus/Ultris/wiki/Installation)
@@ -19,15 +20,11 @@ Datapack Version: [Download](https://www.planetminecraft.com/data-pack/ultris-mi
 **Bosses**
 - [Corrupted Enderman](https://github.com/AndresSplatus/Ultris/wiki/Corrupted-Enderman)
 - [Blaze King](https://github.com/AndresSplatus/Ultris/wiki/Blaze-King)
-- [Ultra Wither](https://github.com/AndresSplatus/Ultris/wiki/Ultra-Wither)
 - [Sanctum Keeper](https://github.com/AndresSplatus/Ultris/wiki/Sanctum-Keeper)
-- [Giant](https://github.com/AndresSplatus/Ultris/wiki/Giant)
-- [Phantom Swarm](https://github.com/AndresSplatus/Ultris/wiki/Phantom-Swarm)
-- [Illusioner](https://github.com/AndresSplatus/Ultris/wiki/Illusioner)
-- [Shulker Stone](https://github.com/AndresSplatus/Ultris/wiki/Shulker-Stone)
 
+**Items**
+- [Ominous Pearl](https://github.com/AndresSplatus/Ultris/wiki/Ominous-Pearl)
+- [Corrupt Dust](https://github.com/AndresSplatus/Ultris/wiki/Corrupt-Dust)
 
 **Structures**
 - [Sanctum](https://github.com/AndresSplatus/Ultris/wiki/Sanctum)
-- [Blaze King Tower](https://github.com/AndresSplatus/Ultris/wiki/Blaze-King-Tower)
-- [End Pyramid](https://github.com/AndresSplatus/Ultris/wiki/End-Pyramid)
