@@ -1,3 +1,5 @@
+Welcome to the Ultris wiki!
+
 ![image](https://user-images.githubusercontent.com/67127955/196544402-2eab76d2-4eb5-42e5-8f3e-d01e3035adcf.png)
 
 Ultris is a Minecraft Boss Expansion mod and datapack that expands Minecraft with 8 new exciting bosses to take on, each with their own quests and rewards. Explore multiple new boss structures, special items, and new foes for you to take on.
