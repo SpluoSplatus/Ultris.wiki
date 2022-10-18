@@ -6,4 +6,4 @@ If you fly with an elytra whilst the Soul is following you, the Soul of the Sanc
 
 Unlike most minions/pets, the Soul of the Sanctum Keeper will not teleport back to you after you die.
 
-![image](https://user-images.githubusercontent.com/67127955/196560668-9c33c556-42fd-4c8b-a997-c2ec72b007ae.png)
+![image](https://user-images.githubusercontent.com/67127955/196561284-63e6c717-246a-4dd4-91ce-7700b4a2915d.png)
