@@ -3,7 +3,9 @@
 
 This page will explain frequently asked questions or questions you may have about Ultris
 
+## Q: Is there a config for Ultris?
 
+There is, though its not accessed how you would access most configs. Perform the command **/function 1_splatus:ultris/admin_menu** in your game chat and click settings.
 
 ## **Q: Why is there a mod version and a datapack version of Ultris?**
 
@@ -34,6 +36,10 @@ A majority of Ultris will not work on Realms. Since Datapack worldgen is marked 
 ## **Q: Will you ever add new bosses?**
 
 Ultris will not be getting new bosses as it would feel weird to suddenly change the current 8 bosses that exist. The only boss I’d really consider removing or replacing is [Phantom Swarm](https://github.com/AndresSplatus/Ultris/wiki/FAQ/_edit) because of it’s annoying spawning.
+
+## Q: Ultris is lagging my server, will it be optimized?
+
+Ultris used to be much laggier, in its current state its very difficult to optimize it any more without rewritting the entire code. Ultris was created a while ago and has a lot of old code that would take a lot of time to clean up, so if your server isn't performing well, you'll either have to disable some bosses within the settings or entirely remove the mod/datapack.
 
 ## **Q: I’ve encountered a bug, where do I report it?**
 
