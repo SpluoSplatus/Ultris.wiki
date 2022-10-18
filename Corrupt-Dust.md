@@ -4,4 +4,4 @@ To corrupt an enderman with it, simply drop the item ontop of an enderman and it
 
 Keep in mind Corrupt Dust will not corrupt an enderman if there is already a [Corrupted Enderman](https://github.com/AndresSplatus/Ultris/wiki/Corrupted-Enderman) within 64 blocks.
 
-![image](https://user-images.githubusercontent.com/67127955/196306328-27f1f4ca-f8f8-456f-8c0b-d6a7c3648228.png)
+![image](https://user-images.githubusercontent.com/67127955/196306380-44697532-5c84-4e98-a9bc-8eebb2088586.png)
