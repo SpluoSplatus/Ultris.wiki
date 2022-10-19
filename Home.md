@@ -28,8 +28,7 @@ _This wiki is currently a work in progess, more is to be added soon!_
 - [Giant]
 (https://github.com/AndresSplatus/Ultris/wiki/Giant)
 - Phantom Swarm
-- [Illusioner]
-(https://github.com/AndresSplatus/Ultris/wiki/Illusioner)
+- [Illusioner](https://github.com/AndresSplatus/Ultris/wiki/Illusioner)
 - Shulker Stone
 
 **Items**
