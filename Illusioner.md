@@ -3,8 +3,6 @@
 
 The Illusioner is a powerful Illager, well trained in the art of deception and trickery. 
 
-![](https://www.9minecraft.net/wp-content/uploads/2022/08/Ultris-Data-Pack-Screenshot-8.jpg)
-
 # Spawning
 To spawn the Illusioner, players will have to find a strange pig emitting blue particles. Upon attacking this pig, the Illusioner’s disguise will be shed and it will reveal itself for a fight.
 
