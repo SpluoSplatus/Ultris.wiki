@@ -1,7 +1,7 @@
 <- [Home](https://github.com/AndresSplatus/Ultris/wiki)
 
 
-This page will explain frequently asked questions or questions you may have about Ultris
+This page will explain frequently asked questions you may have about Ultris
 
 ## Q: Is there a config for Ultris?
 
