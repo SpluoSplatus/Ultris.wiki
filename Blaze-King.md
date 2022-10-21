@@ -22,7 +22,7 @@ In the second phase at around half health will begin. It starts with an introduc
 
 In the final phase, the Blaze King will come in with a loud, angry growl, upon which will summon shields that create areas of damaging flame which you must avoid by jumping. Every 2 seconds, the blaze king will also fire large fireballs, creating an endurance phase where you must be constantly moving and still doing damage to the Blaze King.
 
-The Blaze King does not despawn, however, if y there is no player within 48 blocks away from it, all of its health will regenerate.
+The Blaze King does not despawn, however, if there is no player within 48 blocks away from it, all of its health will regenerate.
 
 # Drops
 
