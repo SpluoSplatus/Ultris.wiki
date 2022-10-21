@@ -15,6 +15,8 @@ Alternatively, a Corrupted Enderman can be created by dropping [Corrupt Dust](ht
 
 The boss has about 100 hearts (200.0f). It moves directly towards the nearest player, can phase through walls and randomly teleport. Occasionally, it’ll shoot Corruption Orbs, which will deal damage unless blocked with a shield.
 
+The Corrupted Enderman can Despawn if you are far away from it
+
 # **Drops**
 
 The Corrupted Enderman drops the following:
