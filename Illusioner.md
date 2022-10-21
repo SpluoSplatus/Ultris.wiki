@@ -12,6 +12,8 @@ Copies- The Illusioner makes three copies of itself while the real one turns inv
 Bow- The Illusioner shoots the player like a regular ranged mob.
 Books- The Illusioner summons a flurry of damaging books at the player.
 
+The Illusioner can Despawn if you are far away from it
+
 # Drops
 Upon death, the Illusioner drops the following:
 * A medium amount of XP
