@@ -16,3 +16,11 @@ Keep in mind mods or Datapacks that add zombie with strength in any part of the 
 The Giant has 150 hearts (300.0f HP). Throughout the fight it’ll follow you and summon trooper zombies from the ground. The Giant will cycle through a shockwave attack where it jumps lands on the ground and deals high damage to players within 6 blocks. A shockwave that deals less damage is released and moves in a circular pattern around the Giant.
 
 The Giant can Despawn if you are far away from it
+
+# Drops
+
+The Giant drops the following
+
+- A medium amount of XP
+- Large amount of rotten flesh 
+- [Giant Stompers](https://github.com/AndresSplatus/Ultris/wiki/Giant-Stompers)
