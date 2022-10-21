@@ -1,7 +1,11 @@
 
 <- [Home](https://github.com/AndresSplatus/Ultris/wiki)
 
+
 The Illusioner is a powerful Illager, well trained in the art of deception and trickery. 
+
+
+![](https://cdn.discordapp.com/attachments/748244223903400028/1032801473052033105/Untitled368_20221020194409.png)
 
 # Spawning
 To spawn the Illusioner, players will have to find a strange pig emitting blue particles. Upon attacking this pig, the Illusioner’s disguise will be shed and it will reveal itself for a fight.
