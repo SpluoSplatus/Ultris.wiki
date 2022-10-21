@@ -20,6 +20,8 @@ The Sanctum Keeper shoots at you, teleports randomly, and heals itself
 
 It'll enter this phase teleporting randomly across the arena, but splitting itself into clones as well. It'll end with one giant, charged shockwave that can deal high damage if you get too close. Once this section finishes, phase 2 proceeds similarly to phase 1 but the boss will cycle through mirrors of itself spinning that constantly follow you.
 
+The Sanctum Keeper does not despawn, however, if there is no player within 24 blocks away from it, all of its health will regenerate.
+
 # Drops
 
 The Sanctum Keeper drops the following:
