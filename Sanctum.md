@@ -9,7 +9,7 @@ The Sanctum is a large, randomly generated, underground dungeon in the overworld
 
 The Sanctum generates underground in the Overworld in the same biomes the strongholds generate in. To locate the Sanctum, you'll need to get an [Ominous Pearl](https://github.com/AndresSplatus/Ultris/wiki/Ominous-Pearl) and merge it with blaze powder in a smithing table. The Sanctum is a jigsaw structure type, and has 15 different room pieces that can generate and 28 total structure pieces. The structure is spaced with a max of 100 chunks and separated by a minimum of 50 chunks. The Sanctum generates 7 jigsaw levels meaning it will branch out 7 times from the center of the Sanctum.
 
-Sanctum paths are the most common structure pieces of the Sanctum. The path pieces are Straight Path, Straight Path Bridge, Turn, Intersection, Stairs, Stairs Intersection, and Stairs Spiral. All room pieces have an equal chance of generating, an exception being the Allay room and Powerhouse room which have a 3 times higher chance than other rooms to generate.
+Sanctum paths are the most common structure pieces of the Sanctum. The path pieces are Straight Path, Straight Path Bridge, Turn, Intersection, Stairs, Stairs Intersection, and Stairs Spiral. All room pieces have an equal chance of generating, an exception being the Allay room and Powerhouse room which have a 3 times higher chance than other rooms to generate. Corruption Labs generate in all Sanctums.
 
 # **Lab**
 
