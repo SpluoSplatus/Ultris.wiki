@@ -5,6 +5,8 @@ The Sanctum is a large, randomly generated, underground dungeon in the overworld
 
 ![image](https://user-images.githubusercontent.com/67127955/196297543-a5ab3375-1e10-417b-a58a-51c9fc8e5f39.png)
 
+ _A randomly generated Sanctum and its layout displayed overhead in 2D_
+
 # **Sanctum Generation**
 
 The Sanctum generates underground in the Overworld in the same biomes the strongholds generate in. To locate the Sanctum, you'll need to get an [Ominous Pearl](https://github.com/AndresSplatus/Ultris/wiki/Ominous-Pearl) and merge it with blaze powder in a smithing table. The Sanctum is a jigsaw structure type, and has 15 different room pieces that can generate and 28 total structure pieces. The structure is spaced with a max of 100 chunks and separated by a minimum of 50 chunks. The Sanctum generates 7 jigsaw levels meaning it will branch out 7 times from the center of the Sanctum.
