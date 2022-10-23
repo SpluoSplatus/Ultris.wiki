@@ -28,16 +28,16 @@ _This wiki is currently a work in progess, more is to be added soon!_
 - [Giant](https://github.com/AndresSplatus/Ultris/wiki/Giant)
 - Phantom Swarm
 - [Illusioner](https://github.com/AndresSplatus/Ultris/wiki/Illusioner)
-- Shulker Stone
+- [Shulker Stone](https://github.com/AndresSplatus/Ultris/wiki/Shulker-Stone)
 
 **Items**
 - [Ominous Pearl](https://github.com/AndresSplatus/Ultris/wiki/Ominous-Pearl)
 - [Blaze King Helmet](https://github.com/AndresSplatus/Ultris/wiki/Blaze-King-Helmet)
-- Shulker Shell Helmet
+- [Shulker Shell Helmet](https://github.com/AndresSplatus/Ultris/wiki/Shulker-Shell-Helmet)
 - [Spirit Bow](https://github.com/AndresSplatus/Ultris/wiki/Spirit-Bow)
 - [Corrupt Dust](https://github.com/AndresSplatus/Ultris/wiki/Corrupt-Dust)
 - [Enchanted Core](https://github.com/AndresSplatus/Ultris/wiki/Enchanted-Core)
-- Giant Stompers
+- [Giant Stompers](https://github.com/AndresSplatus/Ultris/wiki/Giant-Stompers)
 
 **Structures**
 - [Sanctum](https://github.com/AndresSplatus/Ultris/wiki/Sanctum)
