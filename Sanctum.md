@@ -34,6 +34,6 @@ The Sanctum's Powerhouse is the central source of power for the Sanctum. This Sa
 
 You can use the sand converter to farm soul sand from sand. Any amount of sand should be placed into the glass container region, once done, flip the lever and after 0.25 seconds the sand will convert into soul sand.
 
-![image](https://user-images.githubusercontent.com/67127955/197366980-570ed2c6-6e40-4e52-971c-6bb4777fce1d.png)
+![image](https://user-images.githubusercontent.com/67127955/197367251-b2b97c0c-12a3-4481-8161-7d9de2eb0fdc.png)
 
 
