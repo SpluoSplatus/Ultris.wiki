@@ -29,6 +29,7 @@ The Shulker Stone begins this phase by charging up dragon breath and shooting sh
 
 The Shulker Stone drops the following:
 
+* A large amount of XP
 * Shulker Shells
 * Amethyst Shards
 * [Shulker Shell Helmet](https://github.com/AndresSplatus/Ultris/wiki/Shulker-Shell-Helmet)
