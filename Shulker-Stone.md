@@ -18,9 +18,11 @@ Alternatively, you can use hit the Shulker Stone with melee. Around the arena, p
 Throughout the fight, the Shulker Stone will cycle through shooting lasers and firing shulker bullets. Occasionally, small dragon breath regions will rain onto the arena, which when touched deal damage. The boss is divided into two phases.
 
 **Phase 1**
+
 Lasers, shulker bullets and small dragon breath regions are cycled.
 
 **Phase 2**
+
 The Shulker Stone begins this phase by charging up dragon breath and shooting shulker bullets. When finished charging, it will rain down a large area of dragon breath that covers half of the arena. After, it will proceed similarly to phase 1. It will end this phase cycle by shooting its endstones at you and then reappearing.
 
 # Drops
