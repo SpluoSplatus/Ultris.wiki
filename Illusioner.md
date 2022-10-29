@@ -21,4 +21,7 @@ The Illusioner can Despawn if you are far away from it
 # Drops
 Upon death, the Illusioner drops the following:
 * A medium amount of XP
-* A random enchanted book
+
+***
+
+*This page was created by TezlaTower23#8906*
