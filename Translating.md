@@ -1,3 +1,5 @@
+<- [Home](https://github.com/AndresSplatus/Ultris/wiki)
+
 Not everyone reads just English and its known in the development of my mods, which is why they offer translations of text in other languages. These translations are made by community members who are on my Discord Server who are fluent in another language and willing to contribute.
 
 # How to Translate
