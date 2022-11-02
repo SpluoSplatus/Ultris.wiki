@@ -9,8 +9,8 @@ The way translations work is via a text file named "lang.json". This file contai
 **Translation Files:**
 
 Copy the text from the one you are translating and follow the steps below
-- [Ultris Translate File](https://github.com/AndresSplatus/Ultris/blob/main/lang_file) 
-- [Spellbound Weapons Translate File](https://github.com/SpluoSplatus/Spellbound-Weapons/blob/main/lang_file)
+- [Ultris Translation File](https://github.com/AndresSplatus/Ultris/blob/main/lang_file) 
+- [Spellbound Weapons Translation File](https://github.com/SpluoSplatus/Spellbound-Weapons/blob/main/lang_file)
 
 1. Begin by creating a text document in any text editing software
 2. Into this text document, copy and paste in the text from the translation files above step 1.
