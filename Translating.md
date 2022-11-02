@@ -2,7 +2,7 @@ Not everyone reads just English and its known in the development of my mods, whi
 
 # How to Translate
 
-The way translations work is via a text file named "lang.json". This file contains a bunch of text strings from one of my mods which can be translated into different languages. Inside of this file, on the left of one line of text is the original English text from the mod, on the right is the translated text. Depending on the client's selected language, the mods text will then be translated into all of the text in the lang text file.
+The way translations work is via a text file named "lang.json". This file contains a bunch of text strings from one of my mods which can be translated into different languages. Depending on the client's selected language, the mods text will then be translated into all of the text in the lang text file.
 
 1. Begin by creating a text document in any text editing software
 2. Into this text document, copy and paste in the text from the following pages. Select the file you are translating below
