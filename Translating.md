@@ -7,6 +7,7 @@ Not everyone reads just English and its known in the development of my mods, whi
 The way translations work is via a text file named "lang.json". This file contains a bunch of text strings from one of my mods which can be translated into different languages. Depending on the client's selected language, the mods text will then be translated into all of the text in the lang text file.
 
 **Translation Files:**
+Copy the text in the one you are translating and follow the steps below
 - [Ultris](https://github.com/AndresSplatus/Ultris/blob/main/lang_file) 
 - [Spellbound Weapons](https://github.com/SpluoSplatus/Spellbound-Weapons/blob/main/lang_file)
 
