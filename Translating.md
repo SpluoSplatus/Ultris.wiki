@@ -10,7 +10,7 @@ The way translations work is via a text file named "lang.json". This file contai
 - [Ultris](https://github.com/AndresSplatus/Ultris/blob/main/lang_file) 
 - [Spellbound Weapons](https://github.com/AndresSplatus/Spellbound-Weapons/blob/main/lang_file)
 
-3. Original text is on the left of each line, the translated version of that text is on the right of each line _( "original text": "text translated into new language)_
+3. Original text is on the left of each line, the translated version of that text that you are writing is on the right of each line _( "original text": "text translated into new language)_
 4. Once you have finished translating each line, join my Discord Server by clicking [here](https://discord.gg/SyEGYGr5BF) and send me a message @SpluoSplatus#4730 with the lang file attached
 
 **IMPORTANT:** Make sure your translations do not remove or replace any \n's or spaces! It's important these two things are kept in the translation as they space out text and create link breaks in text that appears in chat.
