@@ -7,7 +7,7 @@ The Corrupted Enderman is an Enderman empowered by a sinister energy. It’s voi
 
 # **Spawning**
 
-The Corrupted Enderman’s spawning works by player, meaning all players have an equal chance of finding one. It’ll attempt a spawn around the player every 5 minutes, and in a 1% chance, a Corrupted Enderman spawns
+The Corrupted Enderman spawns randomly in the Overworld. Its spawning works by player, meaning all players have an equal chance of finding one. It’ll attempt a spawn around the player every 5 minutes, and in a 1% chance, a Corrupted Enderman spawns
 
 Alternatively, a Corrupted Enderman can be created by dropping [Corrupt Dust](https://github.com/AndresSplatus/Ultris/wiki/Corrupt-Dust) on an enderman.
 
