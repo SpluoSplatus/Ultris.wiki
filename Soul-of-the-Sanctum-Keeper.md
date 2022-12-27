@@ -6,6 +6,6 @@ Holding an emerald in your mainhand or offhand will make the Soul follow you aro
 
 If you fly with an elytra whilst the Soul is following you, the Soul of the Sanctum Keeper will speed up to match the speed of your flying.
 
-Unlike most minions/pets, the Soul of the Sanctum Keeper will not teleport back to you after you die.
+Unlike most minions/pets, the Soul of the Sanctum Keeper will not teleport back to you after a death.
 
 ![image](https://user-images.githubusercontent.com/67127955/196561284-63e6c717-246a-4dd4-91ce-7700b4a2915d.png)
