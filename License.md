@@ -67,7 +67,7 @@ consider giving Mojang the money they deserve for their game
 vanilla game. 
 
 -All works of Splatus are of and owned by Splatus. Exceptions to this license
-may be granted to certain individuals.
+may be granted to certain individuals, like collaborators of my projects or Mojang.
 
 
 
