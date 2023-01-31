@@ -1,6 +1,9 @@
 
 <- [Home](https://github.com/AndresSplatus/Ultris/wiki)
 
+
+# **About**
+
 The Shulker Stone once ruled an ancient form of the end cities lost to time. Through unknown circumstances, its people sealed its soul away into a pedestal, where it remained in a deep sleep for centuries and lost its form. Legends say someday one will unseal it, reawakening it once more at kingdom's end.
 
 ![image](https://user-images.githubusercontent.com/67127955/197368884-04128a16-272b-4284-922f-0c87b0ecc26d.png)
