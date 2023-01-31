@@ -1,6 +1,7 @@
 
 <- [Home](https://github.com/AndresSplatus/Ultris/wiki)
 
+# **About**
 The Ultra Wither is a version of the Wither that has had its power amplified by a command block. This version of the wither has more health, can dash, explode, and even summon deadly lasers.
 
 ![image](https://user-images.githubusercontent.com/67127955/196564489-78a81923-6bbf-4f84-97da-da412d4c2685.png)
