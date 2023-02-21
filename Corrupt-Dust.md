@@ -1,7 +1,7 @@
 <- [Home](https://github.com/AndresSplatus/Ultris/wiki)
 
 
-Corrupt Dust is an item created in the [Sanctum](https://github.com/AndresSplatus/Ultris/wiki/Sanctum) Lab used to create and corrupt your own [Corrupted Enderman](https://github.com/AndresSplatus/Ultris/wiki/Corrupted-Enderman). It has the resemblance of redstone, When in Item form it'll emit red corruption particles.
+Corrupt Dust is an item created in a [Sanctum Lab](https://github.com/SpluoSplatus/Ultris/wiki/Sanctum#lab) used to create and corrupt your own [Corrupted Enderman](https://github.com/AndresSplatus/Ultris/wiki/Corrupted-Enderman). It has the resemblance of redstone, When in Item form it'll emit red corruption particles.
 
 To corrupt an enderman with it, simply drop the item ontop of an enderman and it will be Corrupted.
 
