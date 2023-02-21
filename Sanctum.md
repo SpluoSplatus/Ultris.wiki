@@ -15,7 +15,7 @@ Sanctum paths are the most common structure pieces of the Sanctum. The path piec
 
 # **Lab**
 
-Within each Sanctum, a lab can be discovered to the left of the pathway of the center of the Sanctum. Within this lab, souls are experimented with and turned into corruptions that have no minds of their own. If the player truly wishes to, they too can create corruptions, specifically Corrupted Enderman.
+Within each Sanctum, a lab can be discovered to the left of the pathway of the center of the Sanctum. Within this lab, souls are experimented with and turned into corruptions. If the player truly wishes to, they too can create corruptions, specifically Corrupted Enderman.
 
 ![image](https://user-images.githubusercontent.com/67127955/196304061-20d33c3f-891e-4174-a6a6-f0bedc9ee435.png)
 
