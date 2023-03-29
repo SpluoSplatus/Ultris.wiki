@@ -9,7 +9,7 @@ The Sanctum Keeper, found deep in the center of the [Sanctum](https://github.com
 
 # Spawning
 
-The Sanctum Keeper is found in the center of the [Sanctum](https://github.com/AndresSplatus/Ultris/Sanctum) structure. When entering its throne room a series of sounds will play an it'll enter the arena with a flourish of soul light. Each [Sanctum](https://github.com/AndresSplatus/Ultris/Sanctum) contains only one Sanctum Keeper spawn, so you must search other [Sanctums](https://github.com/AndresSplatus/Ultris/Sanctum) if you would like to rematch the Sanctum Keeper.
+The Sanctum Keeper is found in the center of the [Sanctum](https://github.com/AndresSplatus/Ultris/Sanctum) structure. When entering its throne room a series of sounds will play and it'll enter the arena with a flourish of soul light. Each [Sanctum](https://github.com/AndresSplatus/Ultris/Sanctum) contains only one Sanctum Keeper spawn, so you must search other [Sanctums](https://github.com/AndresSplatus/Ultris/Sanctum) if you would like to rematch the Sanctum Keeper.
 
 # Attributes and Attacks
 
