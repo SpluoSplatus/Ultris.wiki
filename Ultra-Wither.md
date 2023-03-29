@@ -24,7 +24,7 @@ The Ultra Wither will charge up a large explosion to clear the area around it, h
 **Phase 3**
 No attacks are performed during this phase. The Ultra Wither's command block shatters, exposing its core and leaving the player to perform one final hit. Upon the player hitting the Wither, the boss is defeated.
 
-![image](https://user-images.githubusercontent.com/67127955/228410168-2c17f841-7dce-49d9-be92-f4b775462c23.png)
+![image](https://cdn.discordapp.com/attachments/944397253995548753/1089209265211850882/image.png)
 
 *The Ultra Wither performing an Ultra Dash underground*
 
