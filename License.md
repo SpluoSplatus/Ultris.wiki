@@ -6,7 +6,7 @@ If you have any questions, feel free to ask on my [Discord Server](https://disco
 # Permitted Uses
 
 
-- You are PERMITTED to freely use this modification on singleplayer worlds and multiplayer 
+- You are PERMITTED to freely use this project on singleplayer worlds and multiplayer 
 worlds in your Minecraft game. All Splatus created packs will also follow under 
 this rule. 
 
@@ -47,7 +47,10 @@ copying and pasting my code into your works.
 
 
 
-# Gray Zone
+# Gray Zone and Exceptions
+
+- Modpack Devs: You may edit my project, Vanilla Refresh, specifically only if you would like to change its default settings. I know some features are unwanted in mod packs, so you may edit the default settings file. The file where the default settings is set is `data\vanilla_refresh\functions\other\default_settings.mcfunction` within the zip/jar. Change the values in this file to your liking and then rezip/rejar the project. This is the only file you have to modify to change the default settings.
+
 
 - This pack is only allowed to be modified and used in your single
 player worlds and servers. Do NOT redistribute to other players or servers
