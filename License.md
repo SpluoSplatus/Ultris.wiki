@@ -10,7 +10,7 @@ If you have any questions, feel free to ask on my [Discord Server](https://disco
 worlds in your Minecraft game. All Splatus created packs will also follow under 
 this rule. 
 
-- You are PERMITTED to modify this project's code in single player or in your own servers. 
+- You are PERMITTED to modify this project's code in single player or in your own servers. Click [here](https://github.com/SpluoSplatus/Ultris/wiki/License#gray-zone-and-exceptions) to view more info about modpack deving and modification in modpacks.
 
 - You are PERMITTED to view this packs code and take reference of it. You are NOT permitted to
 directly copy parts of this work into your own projects
@@ -29,10 +29,10 @@ videos of these kinds.
 
 # Prohibited Uses
 
-- You may NOT redistribute this mod out by your own name. Reuploading of this pack
+- You may NOT redistribute this project. Reuploading of this project
 is NOT permitted.
 
-- You may NOT redistribute modified versions of this pack.
+- You may NOT redistribute modified versions of this project. There is an exception for one file in Vanilla Refresh, click [here](https://github.com/SpluoSplatus/Ultris/wiki/License#gray-zone-and-exceptions) to view.
 
 - You may NOT redistribute modified versions of this pack that add new features. 
 This will still count as modifying my pack even if its "adding" to it.
