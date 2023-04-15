@@ -10,9 +10,7 @@ If you have any questions, feel free to ask on my [Discord Server](https://disco
 worlds in your Minecraft game. All Splatus created packs will also follow under 
 this rule. 
 
-- You are PERMITTED to modify parts of this packs code in single player or in your own servers,
-but you are NOT permitted to redistribute your modified pack UNLESS under consent of Splatus. If 
-you want a feature added to one of my packs you can always suggest it on my discord
+- You are PERMITTED to modify this project's code in single player or in your own servers. 
 
 - You are PERMITTED to view this packs code and take reference of it. You are NOT permitted to
 directly copy parts of this work into your own projects
@@ -49,7 +47,7 @@ copying and pasting my code into your works.
 
 # Gray Zone and Exceptions
 
-- Modpack Devs: You may edit my project, Vanilla Refresh, specifically only if you would like to change its default settings. I know some features are unwanted in mod packs, so you may edit the default settings file. The file where the default settings is set is `data\vanilla_refresh\functions\other\default_settings.mcfunction` within the zip/jar. Change the values in this file to your liking and then rezip/rejar the project. This is the only file you have to modify to change the default settings.
+- **Modpack Devs:** You may edit my project, Vanilla Refresh, specifically only if you would like to change its default settings. I know some features are unwanted in mod packs, so you may edit the default settings file. The file where the default settings is set is `data\vanilla_refresh\functions\other\default_settings.mcfunction` within the zip/jar. Change the values in this file to your liking and then rezip/rejar the project. This is the only file you have to modify to change the default settings.
 
 
 - This pack is only allowed to be modified and used in your single
