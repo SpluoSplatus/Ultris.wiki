@@ -2,7 +2,7 @@
 
 *Last Modified: 4/21/2023*
 
-The license for all of my projects! There may be exceptions, if you are looking to do something with my project that isn't allowed normally on the license, feel free to ask on my [Discord Server](https://discord.gg/SyEGYGr5BF) or send me a DM.
+The license for all of my projects! If you have any questions, ask on my [Discord Server](https://discord.gg/SyEGYGr5BF) or send me a DM.
 
 
 # Permitted Uses
@@ -58,7 +58,7 @@ the rule to not steal code or assets. References to file paths, for example "1_s
 - Mojang Studios may use all the content and ideas provided in this pack as part of their game. 
 
 - Exceptions to this license
-may be granted to certain individuals if requested, like collaborators of my projects or Mojang.
+may be granted to certain individuals if requested, or to collaborators of my projects or Mojang.
 
 
 
