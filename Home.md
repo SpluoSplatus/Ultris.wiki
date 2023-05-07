@@ -16,7 +16,7 @@ _This wiki is currently a work in progess, more is to be added soon!_
 **General**
 - [Installation](https://github.com/AndresSplatus/Ultris/wiki/Installation)
 - [FAQ](https://github.com/AndresSplatus/Ultris/wiki/FAQ)
-- [License](https://github.com/AndresSplatus/Vanilla-Refresh/wiki/License)
+- [License](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License)
 - [Translating](https://github.com/AndresSplatus/Ultris/wiki/Translating)
 - [Get Help](https://github.com/AndresSplatus/Ultris/wiki/Support)
 
