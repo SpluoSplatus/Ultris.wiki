@@ -1,4 +1,5 @@
-<- [Home](https://github.com/AndresSplatus/Ultris/wiki)
+<- [Ultris Home](https://github.com/AndresSplatus/Ultris/wiki) <- [Spellbound Weapons Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
+
 
 *Last Modified: 4/21/2023*
 
