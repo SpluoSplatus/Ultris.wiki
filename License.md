@@ -5,7 +5,7 @@
 
 *Last Modified: 4/21/2023*
 
-The license for all of my projects! If you have any questions, ask on my [Discord Server](https://discord.gg/SyEGYGr5BF) or send me a DM.
+The license for all of my Minecraft content! If you have any questions, ask on my [Discord Server](https://discord.gg/SyEGYGr5BF) or send me a DM.
 
 
 # Permitted Uses
