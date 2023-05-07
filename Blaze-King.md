@@ -1,7 +1,7 @@
 <- [Home](https://github.com/AndresSplatus/Ultris/wiki)
 
 # **About**
-The Blaze King crowned the fortresses of the Nether long ago. For much time lately, it has remained in a deep sleep encased in glass at the top of its tower, protected by countless blazes and wither skeletons throughout the surrounding fortress. Legends say someday one will awaken the king once more.
+The Blaze King crowned the fortresses of the Nether long ago. For much time, it has remained in a deep sleep encased in glass at the top of its tower, protected by countless blazes and wither skeletons throughout the surrounding fortress. Legends say someday one will awaken the king once more.
 
 ![image](https://user-images.githubusercontent.com/67127955/196309851-c817f75d-39d5-43af-a492-e637ae99139e.png)
 
